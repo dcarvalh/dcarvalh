@@ -13,6 +13,7 @@ I'm a control software engineer based in Geneva, Switzerland. I write the softwa
 |---|---|---|
 | **Robot Scheduler** · [live](https://workcell.davidcarvalho.work/) | A scheduler for a robotic lab process, with 3D animation and live rescheduling after fault injection. | Python, OR-Tools, React, three.js |
 | [**Fusion Reactor Control Systems**](https://github.com/dcarvalh/FusionReactorControlSystems) · [live](https://dcarvalh.github.io/FusionReactorControlSystems/) | An interactive explainer of how a tokamak is controlled, inspired by TCV at EPFL. Includes a 3D cutaway, a clickable cross-section and a plasma shape morpher. | JavaScript, three.js |
+| [**openEDM**](https://github.com/dcarvalh/energiack-edm) · [live](https://openedm.davidcarvalho.work/) | An open-source energy data management tool that a Swiss commune owns, built at the Energ-IACK hackathon in Geneva. Open data format, quality checks on imported meter data, a 3D map of Geneva, and roles for technical staff, elected officials and the public. | Python, FastAPI, PostgreSQL, Docker, JavaScript, three.js |
 | [**Portfolio**](https://github.com/dcarvalh/portfolio) · [live](https://davidcarvalho.work/) | My personal site, in English, French and Portuguese. | HTML, CSS, JS |
 
 **Other things I've been up to:**
