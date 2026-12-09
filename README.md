@@ -7,7 +7,7 @@ I'm a control software engineer based in Geneva, Switzerland. I write the softwa
 - 🎓 MSc in Electrical and Computer Engineering (Systems, Decision and Control), Instituto Superior Técnico, Lisbon.
 - 🚀 Aerospace nerd and AI enthusiast. Portuguese, English and some French.
 
-### 🏆 Hackathons
+### Hackathons
 
 | Result | Project | What I built | Stack |
 |---|---|---|---|
